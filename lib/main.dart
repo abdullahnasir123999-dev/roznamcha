@@ -1,3 +1,4 @@
+
 import 'package:material_ui/material_ui.dart';
 
 import 'screens/welcome_screen.dart';
@@ -14,10 +15,11 @@ class RoznamchaApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Roznamcha',
-      // TODO 1: The design's seed colour is #0F766E. Replace Colors.deepPurple
-      // with `const Color(0xFF0F766E)`. Every colour in the app is made from it.
+      // TODO 1: The design's seed colour is #0F766E.
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF0F766E),
+        ),
       ),
       home: const WelcomeScreen(),
     );
